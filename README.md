@@ -27,5 +27,5 @@ This investigation reinforced a core rule of digital forensics: surface labels a
 A sincere thank you to my boss, Daniel Anyemedu of HIVE Consult, for designing such a practical, thought-provoking challenge that sharpens our analytical thinking and builds real-world investigative skills!
 
 Full Investigation Report
-Read the Full Forensic Investigation Report (PDF)
+[Read the Full Forensic Investigation Report (PDF)](dfir-operation-silent-attachment.pdf)
 #HIVEConsult #DigitalForensics #CyberSecurity #IncidentResponse #DataRecovery #ContinuousLearning
